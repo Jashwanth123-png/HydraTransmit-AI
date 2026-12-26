@@ -20,6 +20,8 @@ import { getAnonUserId } from "../utils/anonId";
 
 export const USER_TOKEN_KEY = "hydratransit_user_token";
 export const USER_PROFILE_KEY = "hydratransit_user_profile";
+const API_BASE_URL =
+  (import.meta.env.VITE_API_BASE_URL as string | undefined)?.trim().replace(/\/+$/, "") ?? "";
 
 export function getStoredUserToken(): string | null {
   try {
@@ -72,7 +74,8 @@ async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
     }
   }
 
-  const res = await fetch(path, { ...init, headers });
+  const url = path.startsWith("http") ? path : `${API_BASE_URL}${path}`;
+  const res = await fetch(url, { ...init, headers });
   if (!res.ok) {
     const errBody = await res.json().catch(() => ({}));
     throw new Error(errBody.detail || `Request failed (${res.status})`);
