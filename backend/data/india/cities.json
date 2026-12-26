@@ -1,0 +1,16 @@
+[
+  {
+    "city_id": "india",
+    "name": "All India Network",
+    "state": "India",
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "center": { "lat": 21.7679, "lng": 78.8718 },
+    "supported_modes": ["train", "metro", "bus", "mmts", "walk"],
+    "supported_languages": ["en", "te", "hi"],
+    "data_disclaimer": "sample data - verify before travel",
+    "is_sample_data": true,
+    "source_format": "csv+json"
+  }
+]

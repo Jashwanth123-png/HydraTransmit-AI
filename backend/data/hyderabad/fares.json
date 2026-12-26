@@ -1,0 +1,96 @@
+[
+  {
+    "fare_id": "FARE_METRO_STD",
+    "city_id": "hyderabad",
+    "mode": "metro",
+    "route_id": null,
+    "pricing_model": "station_slab",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 2, "fare": 10 },
+      { "min_units": 3, "max_units": 4, "fare": 15 },
+      { "min_units": 5, "max_units": 7, "fare": 25 },
+      { "min_units": 8, "max_units": 10, "fare": 35 },
+      { "min_units": 11, "max_units": 14, "fare": 45 },
+      { "min_units": 15, "max_units": 18, "fare": 50 },
+      { "min_units": 19, "max_units": 99, "fare": 60 }
+    ],
+    "smart_card_discount_pct": 10,
+    "notes": "Single metro fare covers continuous metro-to-metro interchanges (Ameerpet, MGBS, Parade Ground) without exiting fare gates.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_BUS_STD",
+    "city_id": "hyderabad",
+    "mode": "bus",
+    "route_id": null,
+    "pricing_model": "stage_slab",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 2, "fare": 10 },
+      { "min_units": 3, "max_units": 5, "fare": 15 },
+      { "min_units": 6, "max_units": 8, "fare": 25 },
+      { "min_units": 9, "max_units": 99, "fare": 35 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Sample TGSRTC city bus fare per boarding based on stage hops; T24 day pass available.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_BUS_PUSHPAK_AJ",
+    "city_id": "hyderabad",
+    "mode": "bus",
+    "route_id": "R_BUS_PUSHPAK_AJ",
+    "pricing_model": "flat_route",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 99, "fare": 250 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Pushpak AC Airport Express flat sample fare for Western IT/Mehdipatnam corridor.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_BUS_PUSHPAK_AL",
+    "city_id": "hyderabad",
+    "mode": "bus",
+    "route_id": "R_BUS_PUSHPAK_AL",
+    "pricing_model": "flat_route",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 99, "fare": 300 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Pushpak AC Airport Express flat sample fare for Secunderabad/MGBS corridor.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_MMTS_STD",
+    "city_id": "hyderabad",
+    "mode": "mmts",
+    "route_id": null,
+    "pricing_model": "stage_slab",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 3, "fare": 5 },
+      { "min_units": 4, "max_units": 99, "fare": 10 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Lowest-cost suburban commuter rail fare across Hyderabad MMTS network.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_WALK",
+    "city_id": "hyderabad",
+    "mode": "walk",
+    "route_id": null,
+    "pricing_model": "free",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 0, "max_units": 99, "fare": 0 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Pedestrian interchange link.",
+    "is_sample_data": true
+  }
+]

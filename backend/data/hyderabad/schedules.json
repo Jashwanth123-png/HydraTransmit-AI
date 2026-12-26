@@ -1,0 +1,178 @@
+[
+  {
+    "schedule_id": "SCH_METRO_RED",
+    "city_id": "hyderabad",
+    "route_id": "R_METRO_RED",
+    "headway_mins": 5,
+    "first_departure": "06:00",
+    "last_departure": "23:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [3, 2, 3, 6, 2, 2, 3, 2, 3, 4, 3, 5, 4],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_METRO_BLUE",
+    "city_id": "hyderabad",
+    "route_id": "R_METRO_BLUE",
+    "headway_mins": 6,
+    "first_departure": "06:00",
+    "last_departure": "23:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [2, 2, 5, 7, 3, 4, 2, 2, 5, 2, 4, 3],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_METRO_GREEN",
+    "city_id": "hyderabad",
+    "route_id": "R_METRO_GREEN",
+    "headway_mins": 8,
+    "first_departure": "06:00",
+    "last_departure": "22:45",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [2, 5, 3, 2, 2],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_MMTS_FM",
+    "city_id": "hyderabad",
+    "route_id": "R_MMTS_FM",
+    "headway_mins": 25,
+    "first_departure": "05:30",
+    "last_departure": "22:15",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [10, 14, 10, 12, 16],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_MMTS_HL",
+    "city_id": "hyderabad",
+    "route_id": "R_MMTS_HL",
+    "headway_mins": 30,
+    "first_departure": "06:00",
+    "last_departure": "21:45",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [10, 14, 7, 3, 4],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_218D",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_218D",
+    "headway_mins": 10,
+    "first_departure": "05:30",
+    "last_departure": "22:30",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [7, 5, 11, 4, 5, 6, 4, 6, 7, 5],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_10H",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_10H",
+    "headway_mins": 12,
+    "first_departure": "05:45",
+    "last_departure": "22:30",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [7, 7, 5, 11, 6, 5, 5, 8],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_216",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_216",
+    "headway_mins": 14,
+    "first_departure": "06:00",
+    "last_departure": "22:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [15, 8, 12, 9, 12, 6, 7],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_5K",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_5K",
+    "headway_mins": 10,
+    "first_departure": "05:30",
+    "last_departure": "22:30",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [12, 6, 5, 5, 13, 12],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_65",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_65",
+    "headway_mins": 15,
+    "first_departure": "06:00",
+    "last_departure": "21:45",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [18, 12, 22],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_290U",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_290U",
+    "headway_mins": 15,
+    "first_departure": "06:00",
+    "last_departure": "22:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [11, 5, 7, 16, 10],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_194H",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_194H",
+    "headway_mins": 15,
+    "first_departure": "06:00",
+    "last_departure": "22:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [8, 10, 8, 5, 8],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_PUSHPAK_AJ",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_PUSHPAK_AJ",
+    "headway_mins": 20,
+    "first_departure": "00:00",
+    "last_departure": "23:59",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [8, 18, 32],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_PUSHPAK_AL",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_PUSHPAK_AL",
+    "headway_mins": 25,
+    "first_departure": "00:00",
+    "last_departure": "23:59",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [7, 14, 7, 18, 34],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_222",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_222",
+    "headway_mins": 15,
+    "first_departure": "06:00",
+    "last_departure": "22:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [16, 14, 9, 8, 11, 10, 14, 12, 11],
+    "is_sample_data": true
+  },
+  {
+    "schedule_id": "SCH_BUS_250",
+    "city_id": "hyderabad",
+    "route_id": "R_BUS_250",
+    "headway_mins": 14,
+    "first_departure": "06:00",
+    "last_departure": "22:00",
+    "service_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "segment_times_mins": [22, 5, 11, 16, 18],
+    "is_sample_data": true
+  }
+]

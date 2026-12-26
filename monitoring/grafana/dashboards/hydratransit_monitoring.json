@@ -1,0 +1,148 @@
+{
+  "id": null,
+  "uid": "hydratransit-genai-obs",
+  "title": "HydraTransit AI — Gen AI & Backend Monitoring",
+  "tags": ["hydratransit", "fastapi", "genai", "prometheus", "rag", "gemini"],
+  "timezone": "Asia/Kolkata",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "time": { "from": "now-30m", "to": "now" },
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "1. Total API Requests",
+      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "sum(hydratransit_http_requests_total) or vector(0)", "legendFormat": "HTTP Requests" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "steps": [{ "color": "blue", "value": null }] } } }
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "1b. AI Chat Queries Submitted",
+      "gridPos": { "h": 4, "w": 6, "x": 6, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "sum(hydratransit_chat_queries_total) or vector(0)", "legendFormat": "Chat Queries" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "short", "color": { "mode": "thresholds" }, "thresholds": { "steps": [{ "color": "purple", "value": null }] } } }
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "3. API Error Rate (%)",
+      "gridPos": { "h": 4, "w": 6, "x": 12, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "100 * (sum(hydratransit_http_errors_total) or vector(0)) / clamp_min(sum(hydratransit_http_requests_total), 1)", "legendFormat": "Error %" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "percent", "decimals": 2, "thresholds": { "steps": [{ "color": "green", "value": null }, { "color": "yellow", "value": 2 }, { "color": "red", "value": 5 }] } } }
+    },
+    {
+      "id": 4,
+      "type": "stat",
+      "title": "6. RAG Grounding Rate (%)",
+      "gridPos": { "h": 4, "w": 6, "x": 18, "y": 0 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "100 * (sum(hydratransit_rag_grounded_responses_total{grounded=\"true\"}) or vector(0)) / clamp_min(sum(hydratransit_rag_grounded_responses_total), 1)", "legendFormat": "Grounded %" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "percent", "decimals": 1, "thresholds": { "steps": [{ "color": "red", "value": null }, { "color": "yellow", "value": 70 }, { "color": "green", "value": 90 }] } } }
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "1. API Request Rate (req/s by endpoint)",
+      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 4 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "sum by (path) (rate(hydratransit_http_requests_total[1m]))", "legendFormat": "{{path}}" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "reqps" } }
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "2. Response Time — p50 / p95 / p99 (HTTP & AI Chat)",
+      "gridPos": { "h": 7, "w": 12, "x": 12, "y": 4 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "histogram_quantile(0.50, sum by (le) (rate(hydratransit_http_request_duration_seconds_bucket[5m])))", "legendFormat": "HTTP p50" },
+        { "expr": "histogram_quantile(0.95, sum by (le) (rate(hydratransit_http_request_duration_seconds_bucket[5m])))", "legendFormat": "HTTP p95" },
+        { "expr": "histogram_quantile(0.95, sum by (le) (rate(hydratransit_chat_response_duration_seconds_bucket[5m])))", "legendFormat": "AI Chat p95" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "s" } }
+    },
+    {
+      "id": 7,
+      "type": "timeseries",
+      "title": "3. Failed Requests (4xx / 5xx / LLM errors per min)",
+      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 11 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "sum by (status_class) (increase(hydratransit_http_errors_total[1m]))", "legendFormat": "HTTP {{status_class}}" },
+        { "expr": "sum(increase(hydratransit_llm_errors_total[1m]))", "legendFormat": "Gemini Errors" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "short" } }
+    },
+    {
+      "id": 8,
+      "type": "timeseries",
+      "title": "4. CPU Usage (% & cumulative CPU sec rate)",
+      "gridPos": { "h": 7, "w": 6, "x": 12, "y": 11 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "hydratransit_process_cpu_percent", "legendFormat": "Process CPU %" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "percent", "min": 0 } }
+    },
+    {
+      "id": 9,
+      "type": "timeseries",
+      "title": "5. Memory Usage (RSS RAM in MB)",
+      "gridPos": { "h": 7, "w": 6, "x": 18, "y": 11 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "hydratransit_process_memory_rss_bytes / 1024 / 1024", "legendFormat": "RSS RAM (MB)" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "decmbytes", "min": 0 } }
+    },
+    {
+      "id": 10,
+      "type": "timeseries",
+      "title": "6. RAG / Grounded Tool Retrieval Latency (p95 by tool)",
+      "gridPos": { "h": 7, "w": 12, "x": 0, "y": 18 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "histogram_quantile(0.95, sum by (le, tool_name) (rate(hydratransit_rag_tool_duration_seconds_bucket[5m])))", "legendFormat": "{{tool_name}} p95" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "s" } }
+    },
+    {
+      "id": 11,
+      "type": "timeseries",
+      "title": "7. LLM API Token Usage (Gemini prompt / completion / total)",
+      "gridPos": { "h": 7, "w": 8, "x": 12, "y": 18 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "sum by (token_type) (hydratransit_llm_tokens_total)", "legendFormat": "{{token_type}}" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "short" } }
+    },
+    {
+      "id": 12,
+      "type": "stat",
+      "title": "7b. Est. Paid-Tier LLM Cost (USD)",
+      "gridPos": { "h": 7, "w": 4, "x": 20, "y": 18 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [
+        { "expr": "sum(hydratransit_llm_estimated_cost_usd_total) or vector(0)", "legendFormat": "Est. Cost USD" }
+      ],
+      "fieldConfig": { "defaults": { "unit": "currencyUSD", "decimals": 6 } }
+    }
+  ]
+}

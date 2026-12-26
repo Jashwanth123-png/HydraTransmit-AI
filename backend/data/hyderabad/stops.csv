@@ -1,0 +1,51 @@
+stop_id,city_id,name,name_te,name_hi,aliases,modes,lat,lng,zone,landmark,is_interchange,accessible
+HYD_MIYAPUR,hyderabad,Miyapur,మియాపూర్,मियापुर,Miyapur Metro|Miyapur X Roads,metro|bus,17.4968,78.3614,NW,Miyapur Metro Terminus & Bus Bay,true,true
+HYD_JNTU,hyderabad,JNTU College,జెఎన్టీయూ కాలేజీ,जेएनटीयू कॉलेज,JNTUH|Kukatpally JNTU,metro|bus,17.4986,78.3886,NW,JNTU Hyderabad Campus Gate,false,true
+HYD_KPHB,hyderabad,KPHB Colony,కేపీహెచ్‌బీ కాలనీ,केपीएचबी कॉलोनी,KPHB|Kukatpally Housing Board,metro|bus,17.4938,78.4018,NW,KPHB Phase 1 Shopping Area,false,true
+HYD_KUKATPALLY,hyderabad,Kukatpally,కూకట్‌పల్లి,कूकटपल्ली,Kukatpally Bus Stop|KPHB Y Junction,metro|bus,17.4849,78.4116,NW,Kukatpally Main Road Junction,false,true
+HYD_SR_NAGAR,hyderabad,SR Nagar,ఎస్ఆర్ నగర్,एसआर नगर,Sanjeeva Reddy Nagar,metro|bus,17.4418,78.4411,Central-W,SR Nagar Main Circle,false,true
+HYD_AMEERPET,hyderabad,Ameerpet,అమీర్‌పేట,अमीरपेट,Ameerpet Interchange|Ameerpet Metro,metro|bus,17.4375,78.4483,Central,Red & Blue Line Metro Hub,true,true
+HYD_PANJAGUTTA,hyderabad,Panjagutta,పంజాగుట్ట,पंजगुट्टा,Punjagutta,metro|bus,17.4257,78.4512,Central,Panjagutta Central Mall,false,true
+HYD_KHAIRATABAD,hyderabad,Khairatabad,ఖైరతాబాద్,खैरताबाद,Khairatabad MMTS|Khairatabad Circle,metro|bus|mmts,17.4106,78.4606,Central,Hussain Sagar Necklace Road Gate,true,true
+HYD_LAKDI_KA_PUL,hyderabad,Lakdi-ka-pul,లక్డీకాపూల్,लकड़ी का पुल,Lakdikapul|Lakdi ka pul,metro|bus|mmts,17.4046,78.4633,Central,Telephone Bhavan & Assembly Road,true,true
+HYD_NAMPALLY,hyderabad,Nampally Metro,నాంపల్లి మెట్రో,नामपल्ली मेट्रो,Nampally|Exhibition Grounds|నాంపల్లి|नामपल्ली,metro|bus,17.3921,78.4694,Central,Exhibition Grounds Gate,true,true
+HYD_MGBS,hyderabad,MGBS,ఎంజీబీఎస్,एमजीबीएस,Mahatma Gandhi Bus Station|Imlibun,metro|bus,17.3782,78.4810,Central-S,Mahatma Gandhi Intercity Bus Terminus,true,true
+HYD_MALAKPET,hyderabad,Malakpet,మలక్‌పేట,मलकपेट,Malakpet Metro|Malakpet Gunj,metro|bus,17.3755,78.4933,SE,Malakpet Race Course Road,false,true
+HYD_DILSUKHNAGAR,hyderabad,Dilsukhnagar,దిల్‌సుఖ్‌నగర్,दिलसुखनगर,DSNR|Dilsukhnagar Bus Stand,metro|bus,17.3688,78.5257,SE,Dilsukhnagar Commercial Hub,false,true
+HYD_LB_NAGAR,hyderabad,LB Nagar,ఎల్బీ నగర్,एलबी नगर,Lal Bahadur Nagar|LB Nagar Ring Road,metro|bus,17.3497,78.5484,SE,LB Nagar Outer Ring Interchange,true,true
+HYD_RAIDURG,hyderabad,Raidurg,రాయదుర్గ్,रायदुर्ग,Mindspace|Bio-Diversity|Raidurg Metro,metro|bus,17.4422,78.3775,West-IT,Mindspace IT Park Entrance,true,true
+HYD_HITEC_CITY,hyderabad,HITEC City,హైటెక్ సిటీ,हाईटेक सिटी,Hitech City Metro|Cyber Towers,metro|bus,17.4486,78.3832,West-IT,Cyber Towers & Shilparamam,false,true
+HYD_MADHAPUR,hyderabad,Madhapur,మాదాపూర్,माधापुर,Madhapur Metro|Image Hospital,metro|bus,17.4437,78.3919,West-IT,Madhapur Main Road,false,true
+HYD_JUBILEE_CP,hyderabad,Jubilee Hills Check Post,జూబ్లీ హిల్స్ చెక్ పోస్ట్,जुबली हिल्स चेक पोस्ट,Jubilee Hills|KBR Park,metro|bus,17.4288,78.4126,West,KBR National Park Corner,false,true
+HYD_BEGUMPET,hyderabad,Begumpet Metro,బేగంపేట మెట్రో,बेगमपेट मेट्रो,Begumpet|Greenlands|బేగంపేట|बेगमपेट,metro|bus,17.4375,78.4567,Central-N,Lifestyle & Begumpet Flyover,true,true
+HYD_PARADISE,hyderabad,Paradise,పారడైజ్,पैराडाइज,Paradise Circle|Secunderabad Paradise,metro|bus,17.4435,78.4851,North,Paradise Circle Landmark,false,true
+HYD_PARADE_GROUND,hyderabad,JBS Parade Ground,జేబీఎస్ పరేడ్ గ్రౌండ్,जेबीएस परेड ग्राउंड,Parade Ground|JBS|Jubilee Bus Station,metro|bus,17.4431,78.4974,North,Blue & Green Line Interchange & JBS,true,true
+HYD_SEC_EAST,hyderabad,Secunderabad East,సికింద్రాబాద్ ఈస్ట్,सिकंदराबाद ईस्ट,Secunderabad Metro East,metro,17.4357,78.5048,North,Near Secunderabad Junction Gate 1,true,true
+HYD_TARNAKA,hyderabad,Tarnaka,తార్నాక,तारनाका,Tarnaka X Roads|OU Road,metro|bus,17.4281,78.5322,East,Osmania University Road Junction,false,true
+HYD_HABSIGUDA,hyderabad,Habsiguda,హబ్సిగూడ,हबसीगुडा,Habsiguda X Roads|NGRI,metro|bus,17.4203,78.5403,East,CSIR-NGRI & Habsiguda Street,false,true
+HYD_UPPAL,hyderabad,Uppal,ఉప్పల్,उप्पल,Uppal Ring Road|Uppal Stadium,metro|bus,17.4006,78.5597,East,Rajiv Gandhi Cricket Stadium Road,false,true
+HYD_NAGOLE,hyderabad,Nagole,నాగోల్,नागोल,Nagole Metro|Nagole X Roads,metro|bus,17.3908,78.5586,East,Nagole Blue Line Terminus,false,true
+HYD_SEC_WEST,hyderabad,Secunderabad West,సికింద్రాబాద్ వెస్ట్,सिकंदराबाद वेस्ट,Secunderabad Green Metro,metro,17.4337,78.4994,North,Near Secunderabad Railway Alpha Gate,true,true
+HYD_RTC_X_ROADS,hyderabad,RTC X Roads,ఆర్టీసీ క్రాస్ రోడ్స్,आरटीसी क्रॉस रोड्स,RTC Cross Roads|Chikkadpally North,metro|bus,17.4068,78.4968,Central,RTC Bhavan & Sandhya Theatre,false,true
+HYD_NARAYANAGUDA,hyderabad,Narayanaguda,నారాయణగూడ,नारायणगुडा,Narayanaguda YMCA,metro|bus,17.3941,78.4899,Central,YMCA Narayanaguda Circle,false,true
+HYD_SULTAN_BAZAAR,hyderabad,Sultan Bazaar,సుల్తాన్ బజార్,सुल्तान बाज़ार,Koti Metro|Sultan Bazar,metro,17.3863,78.4841,Central,Koti Women's College Gate,true,true
+HYD_LINGAMPALLY,hyderabad,Lingampally MMTS,లింగంపల్లి ఎంఎంటీఎస్,लिंगमपल्ली एमएमटीएस,Lingampally|BHEL|Chandanagar,mmts|bus,17.4828,78.3168,NW,Lingampally Railway & Bus Hub,true,true
+HYD_HITECH_MMTS,hyderabad,Hi-Tech City MMTS,హైటెక్ సిటీ ఎంఎంటీఎస్,हाईटेक सिटी एमएमटीएस,Hafeezpet MMTS|KPHB Phase 4 Rail,mmts|bus,17.4697,78.3812,NW-IT,Near Kondapur & KPHB Phase 4,true,false
+HYD_BEGUMPET_MMTS,hyderabad,Begumpet MMTS,బేగంపేట ఎంఎంటీఎస్,बेगमपेट एमएमटीएस,Begumpet Railway Station,mmts,17.4396,78.4601,Central-N,Begumpet Rail Platform,true,false
+HYD_SEC_RLY,hyderabad,Secunderabad Railway Station,సికింద్రాబాద్ రైల్వే స్టేషన్,सिकंदराबाद रेलवे स्टेशन,Hyderabad|Secunderabad Junction|Secunderabad|Rathifile|సికింద్రాబాద్|सिकंदराबाद|హైదరాబాద్|हैदराबाद,mmts|bus|train,17.4344,78.5015,North,Secunderabad Main Rail & Rathifile Bus Hub,true,true
+HYD_NAMPALLY_RLY,hyderabad,Nampally Railway Station,నాంపల్లి రైల్వే స్టేషన్,नामपल्ली रेलवे स्टेशन,Hyderabad Deccan|Nampally MMTS|నాంపల్లి|నాంపల్లి ఎంఎంటీఎస్,mmts,17.3897,78.4664,Central,Hyderabad Deccan Terminal,true,true
+HYD_KACHEGUDA_MMTS,hyderabad,Kacheguda MMTS,కాచిగూడ ఎంఎంటీఎస్,काचेगुडा एमएमटीएस,Kacheguda Railway Station,mmts,17.3879,78.4979,Central-E,Kacheguda Heritage Railway Station,false,true
+HYD_FALAKNUMA_MMTS,hyderabad,Falaknuma MMTS,ఫలక్‌నుమా ఎంఎంటీఎస్,फलकनुमा एमएमटीएस,Falaknuma|Falaknuma Palace Rail,mmts|bus,17.3340,78.4694,South,Falaknuma Terminus,true,false
+HYD_GACHIBOWLI,hyderabad,Gachibowli Circle,గచ్చిబౌలి సర్కిల్,गचीबौली सर्कल,Gachibowli|Financial District|ISB Road|గచ్చిబౌలి|गचीबौली,bus,17.4401,78.3489,West-IT,Gachibowli Outer Ring Junction,true,true
+HYD_MEHDIPATNAM,hyderabad,Mehdipatnam,మెహదీపట్నం,मेहदीपट्नम,Mehdipatnam Bus Stop|PVNR Expressway,bus,17.3956,78.4400,SW,PVNR Expressway Ramp & Bus Terminal,true,true
+HYD_TOLICHOWKI,hyderabad,Tolichowki,టోలీచౌకి,टोलीचौकी,Tolichowki X Roads|Golconda Road,bus,17.3979,78.4146,SW,Tolichowki Flyover Junction,false,true
+HYD_KOTI_BUS,hyderabad,Koti Bus Terminal,కోఠి బస్ టెర్మినల్,कोठी बस टर्मिनल,Koti|Koti Medical College,bus,17.3853,78.4813,Central,Koti Osmania Medical Bus Terminal,true,true
+HYD_CHARMINAR,hyderabad,Charminar,చార్మినార్,चारमीनार,Charminar Bus Stop|Laad Bazaar|Old City,bus,17.3616,78.4747,Old City,Charminar Heritage Monument,false,true
+HYD_RGIA_AIRPORT,hyderabad,RGIA Shamshabad Airport,శంషాబాద్ విమానాశ్రయం,शमशाबाद एयरपोर्ट,Airport|Shamshabad|Hyderabad Airport|RGIA|శంషాబాద్|ఎయిర్‌పోర్ట్|విమానాశ్రయం|एयरपोर्ट|शमशाबाद,bus,17.2403,78.4294,Airport,Rajiv Gandhi International Airport Pushpak Bay,false,true
+HYD_KONDAPUR,hyderabad,Kondapur,కొండాపూర్,कोंडापुर,Kondapur X Roads|Botanical Garden,bus,17.4600,78.3665,West-IT,Kondapur RTA & Botanical Garden Junction,false,true
+HYD_BANJARA_HILLS,hyderabad,Banjara Hills,బంజారా హిల్స్,बंजारा हिल्स,Banjara Hills Road No 1|GVK One,bus,17.4156,78.4347,Central-W,Banjara Hills Road No 1 & KBR Corridor,false,true
+HYD_KOMPALLY,hyderabad,Kompally,కొంపల్లి,कोमपल्ली,Kompally NH44|Suchitra,bus,17.5372,78.4867,North,Kompally Highway Junction,false,true
+HYD_PATANCHERU,hyderabad,Patancheru,పటాన్‌చెరు,पटानचेरु,Patancheru|BHEL X Roads,bus,17.5287,78.2647,NW,Patancheru Industrial & Outer Ring Bus Hub,false,true
+HYD_ECIL,hyderabad,ECIL X Roads,ఈసీఐఎల్,ईसीआईएल,ECIL|AS Rao Nagar|Sainikpuri,bus,17.4701,78.5724,NE,ECIL Crossroads & Sainikpuri Gateway,false,true
+HYD_MANIKONDA,hyderabad,Manikonda,మణికొండ,मणिकोंडा,Manikonda|Puppalaguda|Narsingi,bus,17.4052,78.3820,West,Manikonda Lanco Hills Road,false,true
+HYD_ATTAPUR,hyderabad,Attapur,అత్తాపూర్,अत्तापुर,Attapur|Rajendranagar|Pillar 143,bus,17.3672,78.4307,SW,Attapur PVNR Expressway Pillar 143,false,true

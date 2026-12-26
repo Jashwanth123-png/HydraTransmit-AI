@@ -1,0 +1,95 @@
+[
+  {
+    "ticket_info_id": "TKT_METRO",
+    "city_id": "hyderabad",
+    "mode": "metro",
+    "title": "Hyderabad Metro Ticketing & Gates",
+    "title_te": "హైదరాబాద్ మెట్రో టికెటింగ్ విధానం",
+    "title_hi": "हैदराबाद मेट्रो टिकटिंग प्रक्रिया",
+    "summary": "Use QR mobile tickets, contactless Smart Cards (10% discount), or station token counters. Keep QR/card ready to tap in and tap out at AFC gates.",
+    "summary_te": "QR మొబైల్ టికెట్, స్మార్ట్ కార్డ్ (10% తగ్గింపు) లేదా స్టేషన్ కౌంటర్ టోకెన్ ఉపయోగించండి. ఎంట్రీ మరియు ఎగ్జిట్ గేట్ల వద్ద స్కాన్ చేయండి.",
+    "summary_hi": "QR मोबाइल टिकट, स्मार्ट कार्ड (10% छूट), या स्टेशन काउंटर टोकन का उपयोग करें। एंट्री और एग्जिट गेट पर स्कैन करें।",
+    "steps": [
+      "Book a QR ticket via official Metro mobile apps/WhatsApp ticketing or buy a token/Smart Card at the concourse counter.",
+      "Scan QR code or tap Smart Card on the green arrow at Automatic Fare Collection (AFC) entry gates.",
+      "Change between Red, Blue, and Green lines inside the paid concourse at Ameerpet, MGBS, or JBS Parade Ground without buying a second ticket.",
+      "Scan the same QR or tap Smart Card at exit gates at your destination."
+    ],
+    "steps_te": [
+      "మొబైల్ యాప్/వాట్సాప్ ద్వారా QR టికెట్ తీసుకోండి లేదా కౌంటర్‌లో టోకెన్/స్మార్ట్ కార్డ్ కొనుగోలు చేయండి.",
+      "ఎంట్రీ AFC గేటు వద్ద QR స్కాన్ చేయండి లేదా స్మార్ట్ కార్డ్ ట్యాప్ చేయండి.",
+      "అమీర్‌పేట, ఎంజీబీఎస్, పరేడ్ గ్రౌండ్‌లో లోపల నుంచే లైన్ మారవచ్చు; రెండో టికెట్ అవసరం లేదు.",
+      "గమ్యస్థానంలో ఎగ్జిట్ గేటు వద్ద అదే QR/కార్డ్‌తో బయటకు రండి."
+    ],
+    "steps_hi": [
+      "मोबाइल ऐप/व्हाट्सएप से QR टिकट लें या स्टेशन काउंटर से टोकन/स्मार्ट कार्ड खरीदें।",
+      "एंट्री AFC गेट पर QR कोड स्कैन करें या स्मार्ट कार्ड टैप करें।",
+      "अमीरपेट, एमजीबीएस और परेड ग्राउंड पर बिना दोबारा टिकट लिए अंदर से ही लाइन बदलें।",
+      "गंतव्य पर एग्जिट गेट पर उसी QR या कार्ड को स्कैन कर बाहर निकलें।"
+    ],
+    "channels": ["Metro Station Ticket Counter & TVM", "TSavaari / Metro QR Apps", "Contactless Metro Smart Card"],
+    "tips": ["Smart Card users get 10% off sample fares.", "Wait behind the yellow tactile line until passengers alight."],
+    "is_sample_data": true
+  },
+  {
+    "ticket_info_id": "TKT_BUS",
+    "city_id": "hyderabad",
+    "mode": "bus",
+    "title": "TGSRTC City & Pushpak Airport Bus Ticketing",
+    "title_te": "TGSRTC సిటీ & పుష్పక్ బస్సు టికెటింగ్",
+    "title_hi": "TGSRTC सिटी और पुष्पक बस टिकटिंग",
+    "summary": "Board the bus and purchase a stage ticket directly from the conductor via cash/UPI, or use a T24 day pass or bus pass.",
+    "summary_te": "బస్సు ఎక్కిన తర్వాత కండక్టర్ వద్ద నగదు లేదా UPI ద్వారా టికెట్ తీసుకోండి, లేదా T24 డే పాస్ ఉపయోగించండి.",
+    "summary_hi": "बस में चढ़कर कंडक्टर से नकद या UPI से टिकट लें, या T24 डे पास का उपयोग करें।",
+    "steps": [
+      "Check the route number on the front LED board (e.g., 218D, 10H, 5K, Pushpak AJ/AL).",
+      "Board from the rear door (front door for Pushpak AC buses) and state your destination stop to the conductor.",
+      "Pay via cash or UPI QR on the handheld e-ticket machine (TIM) and retain your paper ticket.",
+      "For frequent multi-bus trips in a day, ask the conductor for a T24 Day Pass (verify latest pass availability/price before travel)."
+    ],
+    "steps_te": [
+      "బస్సు ముందు బోర్డుపై రూట్ నంబర్ (218D, 10H, 5K, పుష్పక్) చూసి ఎక్కండి.",
+      "బస్సులో కండక్టర్‌కు మీ గమ్యస్థానం చెప్పి నగదు లేదా UPI తో టికెట్ తీసుకోండి.",
+      "ప్రయాణం పూర్తయ్యే వరకు టికెట్‌ను జాగ్రత్తగా ఉంచుకోండి.",
+      "ఒకే రోజు ఎక్కువ బస్సు ప్రయాణాలు ఉంటే కండక్టర్‌ను T24 డే పాస్ గురించి అడగండి."
+    ],
+    "steps_hi": [
+      "बस के सामने लिखे रूट नंबर (218D, 10H, 5K, पुष्पक) को देखकर चढ़ें।",
+      "कंडक्टर को अपना स्टॉप बताएं और नकद या UPI से टिकट खरीदें।",
+      "यात्रा समाप्त होने तक टिकट अपने पास रखें।",
+      "दिन में कई बार बस से सफर करना हो तो कंडक्टर से T24 डे पास के बारे में पूछें।"
+    ],
+    "channels": ["On-board Conductor TIM (Cash / UPI)", "TGSRTC Bus Pass Counters", "Pushpak Airport Boarding Kiosk"],
+    "tips": ["Keep small change or UPI ready during rush hours.", "Ladies seats are reserved in the front section of city buses."],
+    "is_sample_data": true
+  },
+  {
+    "ticket_info_id": "TKT_MMTS",
+    "city_id": "hyderabad",
+    "mode": "mmts",
+    "title": "MMTS Suburban Rail Ticketing",
+    "title_te": "ఎంఎంటీఎస్ సబర్బన్ రైలు టికెటింగ్",
+    "title_hi": "एमएमटीएस उपनगरीय रेल टिकटिंग",
+    "summary": "Buy unreserved suburban rail tickets at railway ticket counters, ATVMs, or the Indian Railways UTS mobile app before boarding.",
+    "summary_te": "రైలు ఎక్కే ముందు స్టేషన్ కౌంటర్, ATVM లేదా UTS మొబైల్ యాప్‌లో MMTS టికెట్ తీసుకోండి.",
+    "summary_hi": "ट्रेन में चढ़ने से पहले रेलवे काउंटर, ATVM या UTS मोबाइल ऐप से MMTS टिकट खरीदें।",
+    "steps": [
+      "Purchase your MMTS unreserved journey ticket BEFORE boarding via UTS app (paperless QR) or station booking window/ATVM.",
+      "Check the suburban display board for your destination (Lingampally, Secunderabad, Nampally, or Falaknuma) and platform number.",
+      "Keep your mobile or printed ticket accessible for TTE inspection."
+    ],
+    "steps_te": [
+      "రైలు ఎక్కే ముందే UTS యాప్ లేదా స్టేషన్ కౌంటర్/ATVM లో టికెట్ తీసుకోండి.",
+      "డిస్‌ప్లే బోర్డుపై ప్లాట్‌ఫారమ్ నంబర్ మరియు రైలు గమ్యస్థానం చూసి ఎక్కండి.",
+      "టికెట్ తనిఖీ కోసం టికెట్‌ను సిద్ధంగా ఉంచండి."
+    ],
+    "steps_hi": [
+      "ट्रेन में चढ़ने से पहले UTS ऐप या स्टेशन काउंटर/ATVM से टिकट जरूर लें।",
+      "प्लेटफॉर्म डिस्प्ले बोर्ड पर अपनी ट्रेन की दिशा और प्लेटफॉर्म नंबर देखें।",
+      "टिकट जांच के लिए मोबाइल या प्रिंट टिकट साथ रखें।"
+    ],
+    "channels": ["Indian Railways UTS Mobile App", "Railway Station Booking Counters", "ATVM Kiosks"],
+    "tips": ["UTS paperless GPS booking requires being slightly outside the station track perimeter.", "MMTS is the lowest-cost option but runs at 25–30 min intervals."],
+    "is_sample_data": true
+  }
+]

@@ -1,0 +1,2 @@
+transfer_id,city_id,from_stop_id,to_stop_id,walk_mins,distance_m,is_paid_area_interchange,bidirectional,notes
+TR_IND_BOM_RAIL,india,IND_BOM_CSMT,IND_BOM_DADAR,18,900,false,true,Mumbai suburban connector transfer between CSMT and Dadar concourses

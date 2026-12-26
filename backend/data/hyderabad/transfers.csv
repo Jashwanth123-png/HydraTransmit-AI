@@ -1,0 +1,9 @@
+transfer_id,city_id,from_stop_id,to_stop_id,walk_mins,distance_m,is_paid_area_interchange,bidirectional,notes
+TR_BEGUMPET_MMTS,hyderabad,HYD_BEGUMPET,HYD_BEGUMPET_MMTS,4,280,false,true,Walk via Begumpet Station footbridge linking Metro and MMTS
+TR_SEC_EAST_RLY,hyderabad,HYD_SEC_EAST,HYD_SEC_RLY,3,220,false,true,Walk from Secunderabad East Metro Gate to Platform 1 & Rathifile Bus Bay
+TR_SEC_WEST_RLY,hyderabad,HYD_SEC_WEST,HYD_SEC_RLY,4,260,false,true,Walk from Secunderabad West Metro Gate to Main Railway Concourse
+TR_NAMPALLY_RLY,hyderabad,HYD_NAMPALLY,HYD_NAMPALLY_RLY,4,300,false,true,Walk along Station Road between Nampally Metro and Hyderabad Deccan Railway Station
+TR_MGBS_KOTI,hyderabad,HYD_MGBS,HYD_KOTI_BUS,7,550,false,true,Short pedestrian walk across Afzalgunj Bridge between MGBS and Koti Bus Terminal
+TR_SULTAN_KOTI,hyderabad,HYD_SULTAN_BAZAAR,HYD_KOTI_BUS,3,200,false,true,Walk from Sultan Bazaar Metro exit to Koti Medical College Bus Bays
+TR_SEC_PARADE_RLY,hyderabad,HYD_PARADE_GROUND,HYD_SEC_RLY,8,650,false,true,Walk from JBS Parade Ground Interchange to Secunderabad Station North Exit
+TR_SEC_EAST_WEST,hyderabad,HYD_SEC_EAST,HYD_SEC_WEST,5,380,false,true,Street-level walkway connecting Secunderabad East and West Metro plazas

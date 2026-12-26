@@ -1,0 +1,31 @@
+[
+  {
+    "ticket_info_id": "TKT_IND_TRAIN",
+    "city_id": "india",
+    "mode": "train",
+    "title": "Indian Railways / Vande Bharat Express Ticketing",
+    "title_te": "భారతీయ రైల్వే / వందే భారత్ టికెటింగ్",
+    "title_hi": "भारतीय रेल / वंदे भारत टिकटिंग",
+    "summary": "Book reserved Sleeper, 3AC, Chair Car, or Vande Bharat tickets online via IRCTC or at PRS railway counters; unreserved tickets via UTS.",
+    "summary_te": "IRCTC యాప్/వెబ్‌సైట్ లేదా రైల్వే రిజర్వేషన్ కౌంటర్ ద్వారా రిజర్వ్ టికెట్లు బుక్ చేయండి; జనరల్ టికెట్ల కోసం UTS ఉపయోగించండి.",
+    "summary_hi": "IRCTC ऐप/वेबसाइट या रेलवे काउंटर से आरक्षित टिकट बुक करें; अनारक्षित टिकट के लिए UTS ऐप उपयोग करें।",
+    "steps": [
+      "Book reserved e-tickets (SL, 3AC, 2AC, CC, EC) on the IRCTC portal/app or PRS counter before travel.",
+      "Carry valid government photo ID (Aadhaar, Passport, Voter ID, or Driving License) matching your ticket.",
+      "Check PNR status, coach position, and platform display board 30 minutes prior to departure."
+    ],
+    "steps_te": [
+      "ప్రయాణానికి ముందు IRCTC యాప్ లేదా రైల్వే కౌంటర్‌లో రిజర్వేషన్ టికెట్ బుక్ చేసుకోండి.",
+      "టికెట్‌తో పాటు చెల్లుబాటు అయ్యే ప్రభుత్వ గుర్తింపు కార్డు తీసుకెళ్లండి.",
+      "రైలు బయలుదేరడానికి 30 నిమిషాల ముందు PNR, కోచ్ మరియు ప్లాట్‌ఫారమ్ వివరాలు చూసుకోండి."
+    ],
+    "steps_hi": [
+      "यात्रा से पहले IRCTC पोर्टल/ऐप या रेलवे काउंटर से आरक्षित टिकट बुक करें।",
+      "यात्रा के समय वैध सरकारी फोटो पहचान पत्र साथ रखें।",
+      "प्रस्थान से 30 मिनट पहले PNR, कोच और प्लेटफॉर्म नंबर की जांच करें।"
+    ],
+    "channels": ["IRCTC Rail Connect App / Website", "PRS Railway Reservation Counters", "UTS App (Unreserved)"],
+    "tips": ["Tatkal booking opens 1 day before journey (10:00 AC, 11:00 Non-AC).", "Vande Bharat and Shatabdi trains include catering options during booking."],
+    "is_sample_data": true
+  }
+]

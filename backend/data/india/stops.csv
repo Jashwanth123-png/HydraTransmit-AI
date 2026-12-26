@@ -1,0 +1,72 @@
+stop_id,city_id,name,name_te,name_hi,aliases,modes,lat,lng,zone,landmark,is_interchange,accessible
+IND_BLR_MAJESTIC,india,Bengaluru (Majestic / KSR),బెంగళూరు మెజెస్టిక్,बेंगलुरु मैजेस्टिक,Bengaluru|Bangalore|Beguluru|Majestic|KSR Bengaluru|బెంగళూరు|बेंगलुरु,train|metro|bus,12.9767,77.5713,South,KSR Bengaluru Rail & Namma Metro Hub,true,true
+IND_BLR_WHITEFIELD,india,Bengaluru Whitefield,బెంగళూరు వైట్‌ఫీల్డ్,बेंगलुरु व्हाइटफील्ड,Whitefield|ITPL Bengaluru,metro|bus,12.9698,77.7499,South,Whitefield IT Corridor Purple Line,false,true
+IND_BLR_KIA,india,Bengaluru Airport (KIA),బెంగళూరు విమానాశ్రయం,बेंगलुरु एयरपोर्ट,Bengaluru Airport|Kempegowda Airport|BLR Airport,metro|bus,13.1986,77.7066,South,Kempegowda International Airport Shuttle Hub,false,true
+IND_MYS,india,Mysuru Junction,మైసూరు జంక్షన్,मैसूर जंक्शन,Mysuru|Mysore|మైసూరు|मैसूर,train|bus,12.3137,76.6454,South,Mysuru Palace & Central Rail Terminal,false,true
+IND_MAA_CENTRAL,india,Chennai Central,చెన్నై సెంట్రల్,चेन्नई सेंट्रल,Chennai|Madras|MGR Chennai Central|చెన్నై|चेन्नई,train|metro|bus,13.0827,80.2750,South,Puratchi Thalaivar Dr. MGR Central Station,true,true
+IND_MAA_AIRPORT,india,Chennai Airport Metro,చెన్నై ఎయిర్‌పోర్ట్,चेन्नई एयरपोर्ट,Chennai Airport|Meenambakkam|MAA Airport,metro|bus,12.9822,80.1636,South,Chennai Metro Blue Line Airport Station,false,true
+IND_TPTY,india,Tirupati,తిరుపతి,तिरुपति,Tirupati|Tirumala Gateway|తిరుపతి|तिरुपति,train|bus,13.6288,79.4192,South,Tirupati Main Railway & APSRTC Bus Stand,false,true
+IND_VJA,india,Vijayawada Junction,విజయవాడ జంక్షన్,विजयवाड़ा जंक्शन,Vijayawada|Bezwada|విజయవాడ|विजयवाड़ा,train|bus,16.5186,80.6198,South,Vijayawada Rail Junction & PNBS Bus Port,true,true
+IND_VSKP,india,Visakhapatnam,విశాఖపట్నం,विशाखापत्तनम,Visakhapatnam|Vizag|Waltair|విశాఖపట్నం|వైజాగ్|विशाखापत्तनम,train|bus,17.7219,83.2896,South,Visakhapatnam Coastal Rail Terminal,false,true
+IND_COK,india,Kochi (Ernakulam),కొచ్చి ఎర్నాకుళం,कोच्चि एर्नाकुलम,Kochi|Cochin|Ernakulam|కొచ్చి|कोच्चि,train|bus,9.9695,76.2916,South,Ernakulam Junction & Kochi Metro Gateway,true,true
+IND_TVM,india,Thiruvananthapuram Central,తిరువనంతపురం,तिरुवनंतपुरम,Thiruvananthapuram|Trivandrum|TVC,train|bus,8.4870,76.9525,South,Thampanoor Rail & KSRTC Terminal,false,true
+IND_CBE,india,Coimbatore Junction,కోయంబత్తూరు,कोयंबटूर,Coimbatore|Kovai,train|bus,10.9974,76.9666,South,Coimbatore Main Junction,false,true
+IND_MDU,india,Madurai Junction,మదురై జంక్షన్,मदुरै जंक्शन,Madurai|Meenakshi Temple City,train|bus,9.9195,78.1112,South,Madurai Heritage Railway Station,false,true
+IND_BOM_CSMT,india,Mumbai CSMT,ముంబై సీఎస్‌ఎంటీ,मुंबई सीएसएमटी,Mumbai|Bombay|CSMT|Victoria Terminus|ముంబై|मुंबई,train|metro|bus,18.9398,72.8355,West,Chhatrapati Shivaji Maharaj Terminus,true,true
+IND_BOM_DADAR,india,Mumbai Dadar,ముంబై దాదర్,मुंबई दादर,Dadar|Mumbai Central|Bandra,train|metro|bus,19.0178,72.8432,West,Dadar Central-Western Rail & Bus Hub,true,true
+IND_BOM_ANDHERI,india,Mumbai Andheri / Airport,ముంబై అంధేరి,मुंबई अंधेरी,Andheri|Mumbai Airport|BOM Airport,metro|bus,19.1197,72.8464,West,Andheri Metro & Airport Express Gateway,false,true
+IND_PNQ,india,Pune Junction,పుణె జంక్షన్,पुणे जंक्शन,Pune|Poona|పుణె|पुणे,train|bus,18.5289,73.8744,West,Pune Railway Junction & MSRTC Hub,true,true
+IND_GOA,india,Goa (Madgaon),గోవా మడ్గావ్,गोवा मडगांव,Goa|Madgaon|Margao|Panjim|గోవా|गोवा,train|bus,15.2683,73.9697,West,Konkan Rail Madgaon Junction,false,true
+IND_AMD,india,Ahmedabad Junction,అహ్మదాబాద్ జంక్షన్,अहमदाबाद जंक्शन,Ahmedabad|Kalupur|Sabarmati|अहमदाबाद,train|bus,23.0268,72.6008,West,Kalupur Railway & BRTS Terminal,true,true
+IND_ST,india,Surat,సూరత్,सूरत,Surat|Diamond City,train|bus,21.2049,72.8408,West,Surat Central Railway Station,false,true
+IND_BRC,india,Vadodara Junction,వడోదర జంక్షన్,वडोदरा जंक्शन,Vadodara|Baroda,train|bus,22.3107,73.1806,West,Vadodara Western Rail Junction,false,true
+IND_UDZ,india,Udaipur City,ఉదయ్‌పూర్,उदयपुर,Udaipur|Lake City,train|bus,24.5692,73.7001,West,Udaipur City Rail & Bus Hub,false,true
+IND_JP,india,Jaipur Junction,జైపూర్ జంక్షన్,जयपुर जंक्शन,Jaipur|Pink City|జైపూర్|जयपुर,train|bus,26.9196,75.7880,North-W,Jaipur Rail Junction & Metro Interchange,true,true
+IND_NGP,india,Nagpur Junction,నాగ్‌పూర్ జంక్షన్,नागपुर जंक्शन,Nagpur|Zero Mile|नागपुर,train|bus,21.1526,79.0886,Central,Nagpur Central Diamond Crossing Junction,true,true
+IND_BPL,india,Bhopal Junction,భోపాల్ జంక్షన్,भोपाल जंक्शन,Bhopal|Rani Kamalapati|भोपाल,train|bus,23.2688,77.4136,Central,Bhopal Main Railway Station,true,true
+IND_IDR,india,Indore Junction,ఇండోర్ జంక్షన్,इंदौर जंक्शन,Indore|इंदौर,train|bus,22.7177,75.8682,Central,Indore Junction & iBus Hub,false,true
+IND_RPR,india,Raipur Junction,రాయ్‌పూర్ జంక్షన్,रायपुर जंक्शन,Raipur|रायपुर,train|bus,21.2568,81.6296,Central,Raipur South East Central Rail Hub,false,true
+IND_DEL_NDLS,india,New Delhi (NDLS),న్యూఢిల్లీ,नई दिल्ली,Delhi|New Delhi|NDLS|Dilli|ఢిల్లీ|న్యూఢిల్లీ|दिल्ली|नई दिल्ली,train|metro|bus,28.6429,77.2191,North,New Delhi Main Rail & Yellow Line Metro,true,true
+IND_DEL_RAJIV,india,Delhi Rajiv Chowk Metro,రాజీవ్ చౌక్ మెట్రో,दिल्ली राजीव चौक,Rajiv Chowk|Connaught Place,metro,28.6328,77.2197,North,Delhi Metro Blue & Yellow Line Hub,true,true
+IND_DEL_IGI,india,Delhi IGI Airport (T3),ఢిల్లీ విమానాశ్రయం,दिल्ली एयरपोर्ट,Delhi Airport|IGI Airport|DEL Airport,metro|bus,28.5562,77.1000,North,Airport Express Line Terminal 3,false,true
+IND_DEL_GURUGRAM,india,Gurugram,గురుగ్రామ్,गुरुग्राम,Gurugram|Gurgaon|HUDA City Centre,metro|bus,28.4595,77.0266,North,Cyber City & Millennium City Metro,false,true
+IND_AGC,india,Agra Cantt,ఆగ్రా క్యాంట్,आगरा कैंट,Agra|Taj Mahal|आगरा,train|bus,27.1578,77.9899,North,Agra Cantt Gatimaan Express Hub,false,true
+IND_LKO,india,Lucknow Junction,లక్నో జంక్షన్,लखनऊ जंक्शन,Lucknow|Charbagh|लखनऊ,train|bus,26.8318,80.9225,North,Lucknow Charbagh Railway Station,true,true
+IND_BSB,india,Varanasi Junction,వారణాసి జంక్షన్,वाराणसी जंक्शन,Varanasi|Banaras|Kashi|वाराणसी|काशी,train|bus,25.3267,82.9866,North,Varanasi Cantt Railway Station,false,true
+IND_CDG,india,Chandigarh,చండీగఢ్,चंडीगढ़,Chandigarh|चंडीगढ़,train|bus,30.7016,76.8213,North,Chandigarh Rail & ISBT Hub,false,true
+IND_ASR,india,Amritsar Junction,అమృత్‌సర్ జంక్షన్,अमृतसर जंक्शन,Amritsar|Golden Temple|अमृतसर,train|bus,31.6331,74.8672,North,Amritsar Railway Terminal,false,true
+IND_DDN,india,Dehradun,డెహ్రాడూన్,देहरादून,Dehradun|Mussoorie Gateway|देहरादून,train|bus,30.3143,78.0332,North,Dehradun Railway Terminal,false,true
+IND_JAT,india,Jammu Tawi,జమ్మూ తవి,जम्मू तवी,Jammu|Katra Gateway|Vaishno Devi|जम्मू,train|bus,32.7064,74.8801,North,Jammu Tawi Northern Rail Hub,false,true
+IND_CCU_HOWRAH,india,Kolkata Howrah,కోల్‌కతా హౌరా,कोलकाता हावड़ा,Kolkata|Calcutta|Howrah|కోల్‌కతా|कोलकाता|हावड़ा,train|metro|bus,22.5839,88.3426,East,Howrah Junction & Underwater Metro Hub,true,true
+IND_CCU_ESPLANADE,india,Kolkata Esplanade Metro,ఎస్ప్లనేడ్ మెట్రో,एस्प्लेनेड मेट्रो,Esplanade|Park Street|Sealdah,metro|bus,22.5646,88.3517,East,Central Kolkata Metro Interchange,true,true
+IND_CCU_AIRPORT,india,Kolkata Airport,కోల్‌కతా ఎయిర్‌పోర్ట్,कोलकाता एयरपोर्ट,Kolkata Airport|Dum Dum|CCU Airport,metro|bus,22.6520,88.4463,East,Netaji Subhas Chandra Bose Airport,false,true
+IND_PNBE,india,Patna Junction,పట్నా జంక్షన్,पटना जंक्शन,Patna|पटना,train|bus,25.6039,85.1376,East,Patna Central Rail Terminal,false,true
+IND_RNC,india,Ranchi Junction,రాంచీ జంక్షన్,रांची जंक्शन,Ranchi|रांची,train|bus,23.3504,85.3340,East,Ranchi Railway Junction,false,true
+IND_BBS,india,Bhubaneswar,భువనేశ్వర్,भुवनेश्वर,Bhubaneswar|Bhubaneshwar|भुवनेश्वर,train|bus,20.2666,85.8436,East,Bhubaneswar Master Canteen Station,true,true
+IND_PURI,india,Puri,పురి,पुरी,Puri|Jagannath Puri|पुरी,train|bus,19.8077,85.8295,East,Puri Coastal Rail Terminus,false,true
+IND_GHY,india,Guwahati,గువాహటి,गुवाहाटी,Guwahati|Kamakhya|Assam|गुवाहाटी,train|bus,26.1818,91.7501,North-East,Guwahati Paltan Bazar Rail Hub,false,true
+IND_NJP,india,Siliguri (NJP),సిలిగురి ఎన్జేపీ,सिलीगुड़ी एनजेपी,Siliguri|New Jalpaiguri|NJP|Darjeeling Gateway,train|bus,26.6838,88.4443,North-East,New Jalpaiguri Junction,false,true
+IND_WGL,india,Warangal / Kazipet,వరంగల్,वारंगल,Warangal|Kazipet|Hanamkonda|వరంగల్|वारंगल,train|bus,17.9689,79.5941,South,Kazipet & Warangal Junction,true,true
+IND_KMT,india,Khammam,ఖమ్మం,खम्मम,Khammam|ఖమ్మం,train|bus,17.2473,80.1514,South,Khammam Rail & Bus Hub,false,true
+IND_NZB,india,Nizamabad,నిజామాబాద్,निजामाबाद,Nizamabad|నిజామాబాద్,train|bus,18.6725,78.0941,South,Nizamabad Railway Station,false,true
+IND_KRMR,india,Karimnagar,కరీంనగర్,करीमनगर,Karimnagar|కరీంనగర్,bus,18.4386,79.1288,South,Karimnagar TGSRTC Bus Port,false,true
+IND_GNT,india,Guntur,గుంటూరు,गुंटूर,Guntur|Amaravati|గుంటూరు,train|bus,16.3067,80.4365,South,Guntur Junction & Amaravati Gateway,false,true
+IND_NLR,india,Nellore,నెల్లూరు,नेल्लोर,Nellore|నెల్లూరు,train|bus,14.4426,79.9865,South,Nellore Railway Station,false,true
+IND_RJY,india,Rajahmundry,రాజమండ్రి,राजमुंदरी,Rajahmundry|Rajamahendravaram|రాజమండ్రి,train|bus,17.0005,81.8040,South,Rajahmundry Godavari Rail Terminal,false,true
+IND_KNL,india,Kurnool,కర్నూలు,कुरनूल,Kurnool|కర్నూలు,train|bus,15.8281,78.0373,South,Kurnool City Station,false,true
+IND_TPJ,india,Tiruchirappalli (Trichy),తిరుచ్చి,तिरुचिरापल्ली,Trichy|Tiruchirappalli,train|bus,10.7905,78.7047,South,Tiruchirappalli Junction,false,true
+IND_SA,india,Salem,సేలం,सेलम,Salem,train|bus,11.6643,78.1460,South,Salem Junction,false,true
+IND_MAQ,india,Mangaluru,మంగళూరు,मंगलुरु,Mangalore|Mangaluru,train|bus,12.8698,74.8431,South,Mangaluru Central Railway Station,false,true
+IND_UBL,india,Hubballi,హుబ్లీ,हुबली,Hubli|Hubballi|Dharwad,train|bus,15.3647,75.1240,South,SSS Hubballi Junction,false,true
+IND_CLT,india,Kozhikode (Calicut),కోజికోడ్,कोझिकोड,Calicut|Kozhikode,train|bus,11.2488,75.7804,South,Kozhikode Railway Station,false,true
+IND_NK,india,Nashik Road,నాసిక్,नाशिक,Nashik|Shirdi Gateway|నాशिक,train|bus,19.9516,73.8414,West,Nashik Road Station,false,true
+IND_RJT,india,Rajkot,రాజ్‌కోట్,राजकोट,Rajkot|राजकोट,train|bus,22.3039,70.8022,West,Rajkot Junction,false,true
+IND_CNB,india,Kanpur Central,కాన్పూర్,कानपुर सेंट्रल,Kanpur|कानपुर,train|bus,26.4539,80.3511,North,Kanpur Central Railway Station,true,true
+IND_PRYJ,india,Prayagraj,ప్రయాగ్‌రాజ్,प्रयागराज,Prayagraj|Allahabad|प्रयागराज,train|bus,25.4448,81.8338,North,Prayagraj Junction,false,true
+IND_AY,india,Ayodhya Dham,అయోధ్య,अयोध्या,Ayodhya|Faizabad|अयोध्या,train|bus,26.7922,82.1998,North,Ayodhya Dham Junction,false,true
+IND_GWL,india,Gwalior,గ్వాలియర్,ग्वालियर,Gwalior|ग्वालियर,train|bus,26.2183,78.1828,Central,Gwalior Junction,false,true
+IND_JU,india,Jodhpur,జోధ్‌పూర్,जोधपुर,Jodhpur|Blue City|जोधपुर,train|bus,26.2837,73.0222,West,Jodhpur Junction,false,true
+IND_HW,india,Haridwar / Rishikesh,హరిద్వార్,हरिद्वार,Haridwar|Rishikesh|हरिद्वार,train|bus,29.9457,78.1642,North,Haridwar Junction & Yoga Gateway,false,true
+IND_SML,india,Shimla,సిమ్లా,शिमला,Shimla|Kalka|शिमला,train|bus,31.1048,77.1734,North,Shimla Heritage Rail & ISBT,false,true
+IND_CTCK,india,Cuttack,కటక్,कटक,Cuttack|कटक,train|bus,20.4625,85.8830,East,Cuttack Junction,false,true
+IND_SHL,india,Shillong,షిల్లాంగ్,शिलांग,Shillong|Meghalaya|शिलांग,bus,25.5788,91.8933,North-East,Shillong Police Bazar Bus Hub,false,true

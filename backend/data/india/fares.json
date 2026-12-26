@@ -1,0 +1,50 @@
+[
+  {
+    "fare_id": "FARE_IND_TRAIN",
+    "city_id": "india",
+    "mode": "train",
+    "route_id": null,
+    "pricing_model": "stage_slab",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 1, "fare": 450 },
+      { "min_units": 2, "max_units": 2, "fare": 850 },
+      { "min_units": 3, "max_units": 4, "fare": 1350 },
+      { "min_units": 5, "max_units": 99, "fare": 1950 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Sample Indian Railways Express / Vande Bharat / 3AC intercity corridor fare slabs.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_IND_BUS",
+    "city_id": "india",
+    "mode": "bus",
+    "route_id": null,
+    "pricing_model": "stage_slab",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 1, "fare": 650 },
+      { "min_units": 2, "max_units": 2, "fare": 1150 },
+      { "min_units": 3, "max_units": 99, "fare": 1650 }
+    ],
+    "smart_card_discount_pct": 0,
+    "notes": "Sample Pan-India Intercity AC/Volvo Bus fare slabs.",
+    "is_sample_data": true
+  },
+  {
+    "fare_id": "FARE_IND_METRO",
+    "city_id": "india",
+    "mode": "metro",
+    "route_id": null,
+    "pricing_model": "station_slab",
+    "currency": "INR",
+    "slabs": [
+      { "min_units": 1, "max_units": 2, "fare": 30 },
+      { "min_units": 3, "max_units": 99, "fare": 60 }
+    ],
+    "smart_card_discount_pct": 10,
+    "notes": "Sample Metro fare for Delhi, Mumbai, Bengaluru, Chennai & Kolkata links.",
+    "is_sample_data": true
+  }
+]

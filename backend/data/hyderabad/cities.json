@@ -1,0 +1,16 @@
+[
+  {
+    "city_id": "hyderabad",
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "center": { "lat": 17.385, "lng": 78.4867 },
+    "supported_modes": ["metro", "bus", "mmts", "walk"],
+    "supported_languages": ["en", "te", "hi"],
+    "data_disclaimer": "sample data - verify before travel",
+    "is_sample_data": true,
+    "source_format": "csv+json"
+  }
+]

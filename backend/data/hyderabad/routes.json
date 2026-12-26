@@ -1,0 +1,307 @@
+[
+  {
+    "route_id": "R_METRO_RED",
+    "city_id": "hyderabad",
+    "name": "Metro Red Line (Miyapur - LB Nagar)",
+    "name_te": "మెట్రో రెడ్ లైన్ (మియాపూర్ - ఎల్బీ నగర్)",
+    "name_hi": "मेट्रो रेड लाइन (मियापुर - एलबी नगर)",
+    "mode": "metro",
+    "line_code": "RED",
+    "operator": "L&T Hyderabad Metro Rail",
+    "color": "#E11D48",
+    "stop_ids": [
+      "HYD_MIYAPUR", "HYD_JNTU", "HYD_KPHB", "HYD_KUKATPALLY", "HYD_SR_NAGAR",
+      "HYD_AMEERPET", "HYD_PANJAGUTTA", "HYD_KHAIRATABAD", "HYD_LAKDI_KA_PUL",
+      "HYD_NAMPALLY", "HYD_MGBS", "HYD_MALAKPET", "HYD_DILSUKHNAGAR", "HYD_LB_NAGAR"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Air-conditioned rapid metro corridor connecting NW to SE Hyderabad.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_METRO_BLUE",
+    "city_id": "hyderabad",
+    "name": "Metro Blue Line (Raidurg - Nagole)",
+    "name_te": "మెట్రో బ్లూ లైన్ (రాయదుర్గ్ - నాగోల్)",
+    "name_hi": "मेट्रो ब्लू लाइन (रायदुर्ग - नागोल)",
+    "mode": "metro",
+    "line_code": "BLUE",
+    "operator": "L&T Hyderabad Metro Rail",
+    "color": "#2563EB",
+    "stop_ids": [
+      "HYD_RAIDURG", "HYD_HITEC_CITY", "HYD_MADHAPUR", "HYD_JUBILEE_CP",
+      "HYD_AMEERPET", "HYD_BEGUMPET", "HYD_PARADISE", "HYD_PARADE_GROUND",
+      "HYD_SEC_EAST", "HYD_TARNAKA", "HYD_HABSIGUDA", "HYD_UPPAL", "HYD_NAGOLE"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Primary IT corridor to Secunderabad & East Hyderabad metro line.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_METRO_GREEN",
+    "city_id": "hyderabad",
+    "name": "Metro Green Line (JBS Parade Ground - MGBS)",
+    "name_te": "మెట్రో గ్రీన్ లైన్ (పరేడ్ గ్రౌండ్ - ఎంజీబీఎస్)",
+    "name_hi": "मेट्रो ग्रीन लाइन (परेड ग्राउंड - एमजीबीएस)",
+    "mode": "metro",
+    "line_code": "GREEN",
+    "operator": "L&T Hyderabad Metro Rail",
+    "color": "#16A34A",
+    "stop_ids": [
+      "HYD_PARADE_GROUND", "HYD_SEC_WEST", "HYD_RTC_X_ROADS",
+      "HYD_NARAYANAGUDA", "HYD_SULTAN_BAZAAR", "HYD_MGBS"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "North-South central connector linking Secunderabad/JBS to Koti & MGBS.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_MMTS_FM",
+    "city_id": "hyderabad",
+    "name": "MMTS Lingampally - Falaknuma",
+    "name_te": "ఎంఎంటీఎస్ లింగంపల్లి - ఫలక్‌నుమా",
+    "name_hi": "एमएमटीएस लिंगमपल्ली - फलकनुमा",
+    "mode": "mmts",
+    "line_code": "MMTS-FM",
+    "operator": "South Central Railway (MMTS)",
+    "color": "#7C3AED",
+    "stop_ids": [
+      "HYD_LINGAMPALLY", "HYD_HITECH_MMTS", "HYD_BEGUMPET_MMTS",
+      "HYD_SEC_RLY", "HYD_KACHEGUDA_MMTS", "HYD_FALAKNUMA_MMTS"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Budget suburban commuter train via Secunderabad & Kacheguda.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_MMTS_HL",
+    "city_id": "hyderabad",
+    "name": "MMTS Lingampally - Nampally",
+    "name_te": "ఎంఎంటీఎస్ లింగంపల్లి - నాంపల్లి",
+    "name_hi": "एमएमटीएस लिंगमपल्ली - नामपल्ली",
+    "mode": "mmts",
+    "line_code": "MMTS-HL",
+    "operator": "South Central Railway (MMTS)",
+    "color": "#9333EA",
+    "stop_ids": [
+      "HYD_LINGAMPALLY", "HYD_HITECH_MMTS", "HYD_BEGUMPET_MMTS",
+      "HYD_KHAIRATABAD", "HYD_LAKDI_KA_PUL", "HYD_NAMPALLY_RLY"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Suburban rail link into Hyderabad Deccan (Nampally) via Necklace Road.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_218D",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 218D (Miyapur - MGBS)",
+    "name_te": "బస్సు 218D (మియాపూర్ - ఎంజీబీఎస్)",
+    "name_hi": "बस 218D (मियापुर - एमजीबीएस)",
+    "mode": "bus",
+    "line_code": "218D",
+    "operator": "TGSRTC City Ordinary/Metro Express",
+    "color": "#EA580C",
+    "stop_ids": [
+      "HYD_MIYAPUR", "HYD_KPHB", "HYD_KUKATPALLY", "HYD_SR_NAGAR",
+      "HYD_AMEERPET", "HYD_PANJAGUTTA", "HYD_KHAIRATABAD", "HYD_LAKDI_KA_PUL",
+      "HYD_NAMPALLY", "HYD_KOTI_BUS", "HYD_MGBS"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Frequent highway bus parallel to Red Line Metro at lower cost.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_10H",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 10H (Secunderabad - Gachibowli)",
+    "name_te": "బస్సు 10H (సికింద్రాబాద్ - గచ్చిబౌలి)",
+    "name_hi": "बस 10H (सिकंदराबाद - गचीबौली)",
+    "mode": "bus",
+    "line_code": "10H",
+    "operator": "TGSRTC Metro Express",
+    "color": "#D97706",
+    "stop_ids": [
+      "HYD_SEC_RLY", "HYD_PARADISE", "HYD_BEGUMPET", "HYD_AMEERPET",
+      "HYD_JUBILEE_CP", "HYD_MADHAPUR", "HYD_HITEC_CITY", "HYD_RAIDURG", "HYD_GACHIBOWLI"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Direct IT corridor express bus from Secunderabad to Gachibowli.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_216",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 216 (Lingampally - Koti)",
+    "name_te": "బస్సు 216 (లింగంపల్లి - కోఠి)",
+    "name_hi": "बस 216 (लिंगमपल्ली - कोठी)",
+    "mode": "bus",
+    "line_code": "216",
+    "operator": "TGSRTC City Bus",
+    "color": "#F59E0B",
+    "stop_ids": [
+      "HYD_LINGAMPALLY", "HYD_GACHIBOWLI", "HYD_RAIDURG", "HYD_TOLICHOWKI",
+      "HYD_MEHDIPATNAM", "HYD_LAKDI_KA_PUL", "HYD_NAMPALLY", "HYD_KOTI_BUS"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Major West-Central bus serving Gachibowli, Tolichowki & Mehdipatnam.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_5K",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 5K (Secunderabad - Charminar - Falaknuma)",
+    "name_te": "బస్సు 5K (సికింద్రాబాద్ - చార్మినార్ - ఫలక్‌నుమా)",
+    "name_hi": "बस 5K (सिकंदराबाद - चारमीनार - फलकनुमा)",
+    "mode": "bus",
+    "line_code": "5K",
+    "operator": "TGSRTC City Bus",
+    "color": "#C2410C",
+    "stop_ids": [
+      "HYD_SEC_RLY", "HYD_RTC_X_ROADS", "HYD_NARAYANAGUDA",
+      "HYD_KOTI_BUS", "HYD_MGBS", "HYD_CHARMINAR", "HYD_FALAKNUMA_MMTS"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Heritage Old City connector linking Secunderabad, Koti, MGBS & Charminar.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_65",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 65 (Mehdipatnam - Charminar - LB Nagar)",
+    "name_te": "బస్సు 65 (మెహదీపట్నం - చార్మినార్ - ఎల్బీ నగర్)",
+    "name_hi": "बस 65 (मेहदीपट्नम - चारमीनार - एलबी नगर)",
+    "mode": "bus",
+    "line_code": "65",
+    "operator": "TGSRTC City Bus",
+    "color": "#B45309",
+    "stop_ids": [
+      "HYD_MEHDIPATNAM", "HYD_CHARMINAR", "HYD_FALAKNUMA_MMTS", "HYD_LB_NAGAR"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Southern cross-city corridor connecting Mehdipatnam, Old City & LB Nagar.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_290U",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 290U (Secunderabad - Uppal - LB Nagar)",
+    "name_te": "బస్సు 290U (సికింద్రాబాద్ - ఉప్పల్ - ఎల్బీ నగర్)",
+    "name_hi": "बस 290U (सिकंदराबाद - उप्पल - एलबी नगर)",
+    "mode": "bus",
+    "line_code": "290U",
+    "operator": "TGSRTC Metro Express",
+    "color": "#EA580C",
+    "stop_ids": [
+      "HYD_SEC_RLY", "HYD_TARNAKA", "HYD_HABSIGUDA",
+      "HYD_UPPAL", "HYD_DILSUKHNAGAR", "HYD_LB_NAGAR"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "East Hyderabad ring route linking Uppal Blue Line to LB Nagar Red Line.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_194H",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 194H (Miyapur - Hi-Tech City - Gachibowli)",
+    "name_te": "బస్సు 194H (మియాపూర్ - హైటెక్ సిటీ - గచ్చిబౌలి)",
+    "name_hi": "बस 194H (मियापुर - हाईटेक सिटी - गचीबौली)",
+    "mode": "bus",
+    "line_code": "194H",
+    "operator": "TGSRTC Metro Express",
+    "color": "#F97316",
+    "stop_ids": [
+      "HYD_MIYAPUR", "HYD_JNTU", "HYD_HITECH_MMTS",
+      "HYD_HITEC_CITY", "HYD_RAIDURG", "HYD_GACHIBOWLI"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Fast NW residential to HITEC City & Gachibowli connector.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_PUSHPAK_AJ",
+    "city_id": "hyderabad",
+    "name": "Pushpak Airport Express AJ (Raidurg - Gachibowli - RGIA)",
+    "name_te": "పుష్పక్ ఎయిర్‌పోర్ట్ బస్సు AJ (గచ్చిబౌలి - శంషాబాద్)",
+    "name_hi": "पुष्पक एयरपोर्ट एक्सप्रेस AJ (गचीबौली - एयरपोर्ट)",
+    "mode": "bus",
+    "line_code": "PUSHPAK-AJ",
+    "operator": "TGSRTC Pushpak AC Liner",
+    "color": "#0284C7",
+    "stop_ids": [
+      "HYD_RAIDURG", "HYD_GACHIBOWLI", "HYD_MEHDIPATNAM", "HYD_RGIA_AIRPORT"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "24x7 AC airport shuttle via ORR & PVNR Expressway.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_PUSHPAK_AL",
+    "city_id": "hyderabad",
+    "name": "Pushpak Airport Express AL (Secunderabad - MGBS - RGIA)",
+    "name_te": "పుష్పక్ ఎయిర్‌పోర్ట్ బస్సు AL (సికింద్రాబాద్ - ఎంజీబీఎస్ - శంషాబాద్)",
+    "name_hi": "पुष्पक एयरपोर्ट एक्सप्रेस AL (सिकंदराबाद - एमजीबीएस - एयरपोर्ट)",
+    "mode": "bus",
+    "line_code": "PUSHPAK-AL",
+    "operator": "TGSRTC Pushpak AC Liner",
+    "color": "#0369A1",
+    "stop_ids": [
+      "HYD_SEC_RLY", "HYD_PARADISE", "HYD_NARAYANAGUDA",
+      "HYD_MGBS", "HYD_LB_NAGAR", "HYD_RGIA_AIRPORT"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "AC airport shuttle serving Secunderabad, Central Hyderabad & LB Nagar.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_222",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 222 (Patancheru - Kondapur - Manikonda - Banjara Hills - Attapur)",
+    "name_te": "బస్సు 222 (పటాన్‌చెరు - కొండాపూర్ - బంజారా హిల్స్)",
+    "name_hi": "बस 222 (पटानचेरु - कोंडापुर - बंजारा हिल्स)",
+    "mode": "bus",
+    "line_code": "222",
+    "operator": "TGSRTC City Bus",
+    "color": "#EA580C",
+    "stop_ids": [
+      "HYD_PATANCHERU", "HYD_LINGAMPALLY", "HYD_KONDAPUR", "HYD_HITEC_CITY",
+      "HYD_GACHIBOWLI", "HYD_MANIKONDA", "HYD_TOLICHOWKI", "HYD_BANJARA_HILLS",
+      "HYD_MEHDIPATNAM", "HYD_ATTAPUR"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Western suburb connector linking Patancheru, Kondapur, Manikonda, Banjara Hills & Attapur.",
+    "is_sample_data": true
+  },
+  {
+    "route_id": "R_BUS_250",
+    "city_id": "hyderabad",
+    "name": "TGSRTC Bus 250 (Kompally - Secunderabad - ECIL - Uppal)",
+    "name_te": "బస్సు 250 (కొంపల్లి - సికింద్రాబాద్ - ఈసీఐఎల్ - ఉప్పల్)",
+    "name_hi": "बस 250 (कोमपल्ली - सिकंदराबाद - ईसीआईएल - उप्पल)",
+    "mode": "bus",
+    "line_code": "250",
+    "operator": "TGSRTC City Bus",
+    "color": "#D97706",
+    "stop_ids": [
+      "HYD_KOMPALLY", "HYD_PARADE_GROUND", "HYD_SEC_RLY", "HYD_TARNAKA", "HYD_ECIL", "HYD_UPPAL"
+    ],
+    "bidirectional": true,
+    "active": true,
+    "notes": "Northern & Eastern Hyderabad connector serving Kompally, Secunderabad & ECIL.",
+    "is_sample_data": true
+  }
+]

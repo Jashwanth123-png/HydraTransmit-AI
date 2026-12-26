@@ -1,0 +1,559 @@
+{
+  "total_queries": 30,
+  "passed": 30,
+  "overall_accuracy_pct": 100.0,
+  "by_language": {
+    "en": {
+      "total": 10,
+      "passed": 10,
+      "accuracy_pct": 100.0
+    },
+    "te": {
+      "total": 10,
+      "passed": 10,
+      "accuracy_pct": 100.0
+    },
+    "hi": {
+      "total": 10,
+      "passed": 10,
+      "accuracy_pct": 100.0
+    }
+  },
+  "zero_hallucination_passed": 30,
+  "cases": [
+    {
+      "qid": "EN_01",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_02",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_03",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_04",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_05",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_06",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_ticketing"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_07",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_stop_info"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_08",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_fare"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_09",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "EN_10",
+      "lang": "en",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_01",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_02",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_03",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_04",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_05",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_06",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_07",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_ticketing"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_08",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_ticketing"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_09",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_stop_info"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "TE_10",
+      "lang": "te",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_01",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_02",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_03",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_04",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_05",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_06",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "find_routes"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_07",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_ticketing"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_08",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_ticketing"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_09",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [
+        "get_stop_info"
+      ],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    },
+    {
+      "qid": "HI_10",
+      "lang": "hi",
+      "passed": true,
+      "engine": "deterministic_fallback",
+      "tools_called": [],
+      "checks": {
+        "language_ok": true,
+        "tool_ok": true,
+        "status_ok": true,
+        "origin_ok": true,
+        "dest_ok": true,
+        "text_ok": true,
+        "no_hallucination_ok": true
+      }
+    }
+  ]
+}
