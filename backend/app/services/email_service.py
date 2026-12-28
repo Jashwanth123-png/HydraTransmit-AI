@@ -10,17 +10,39 @@ import smtplib
 import ssl
 from typing import Iterable
 
+import httpx
+
 from app.config import get_settings
 
 logger = logging.getLogger(__name__)
 
+BREVO_API_URL = "https://api.brevo.com/v3/smtp/email"
+RESEND_API_URL = "https://api.resend.com/emails"
+
 
 class EmailConfigError(RuntimeError):
-    """Raised when SMTP environment variables are missing or incomplete."""
+    """Raised when no email provider environment variables are configured."""
 
 
 class EmailDeliveryError(RuntimeError):
-    """Raised when SMTP server rejects or fails to deliver an email."""
+    """Raised when the email provider rejects or fails to deliver an email."""
+
+
+def _resolved_from_email() -> str:
+    s = get_settings()
+    return (s.email_from.strip() or s.smtp_from_email.strip() or s.smtp_username.strip())
+
+
+def is_brevo_configured() -> bool:
+    """Return True when Brevo HTTPS API key and sender email are configured."""
+    s = get_settings()
+    return bool(s.brevo_api_key.strip() and _resolved_from_email())
+
+
+def is_resend_configured() -> bool:
+    """Return True when Resend HTTPS API key and sender email are configured."""
+    s = get_settings()
+    return bool(s.resend_api_key.strip() and _resolved_from_email())
 
 
 def is_smtp_configured() -> bool:
@@ -35,12 +57,82 @@ def is_smtp_configured() -> bool:
     )
 
 
+def is_email_configured() -> bool:
+    """Return True when any supported email provider (Brevo, Resend, or SMTP) is configured."""
+    return is_brevo_configured() or is_resend_configured() or is_smtp_configured()
+
+
+async def _send_via_brevo(to_email: str, subject: str, plain_body: str, html_body: str) -> None:
+    s = get_settings()
+    from_email = _resolved_from_email()
+    payload = {
+        "sender": {"name": "HydraTransit AI", "email": from_email},
+        "to": [{"email": to_email}],
+        "subject": subject,
+        "textContent": plain_body,
+        "htmlContent": html_body,
+    }
+    headers = {
+        "api-key": s.brevo_api_key.strip(),
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+    }
+    try:
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            resp = await client.post(BREVO_API_URL, json=payload, headers=headers)
+    except Exception as exc:
+        logger.error("Brevo HTTPS API request failed for %s: %s", to_email, exc)
+        raise EmailDeliveryError(f"Failed to send email via Brevo API: {exc}") from exc
+
+    if not resp.is_success:
+        logger.error("Brevo API rejected email to %s (%s): %s", to_email, resp.status_code, resp.text[:300])
+        detail = ""
+        try:
+            body = resp.json()
+            detail = str(body.get("message") or body.get("code") or "")
+        except Exception:
+            detail = resp.text[:200]
+        raise EmailDeliveryError(f"Brevo email failed ({resp.status_code}): {detail or 'Check BREVO_API_KEY and verified sender.'}")
+
+
+async def _send_via_resend(to_email: str, subject: str, plain_body: str, html_body: str) -> None:
+    s = get_settings()
+    from_email = _resolved_from_email()
+    payload = {
+        "from": f"HydraTransit AI <{from_email}>",
+        "to": [to_email],
+        "subject": subject,
+        "text": plain_body,
+        "html": html_body,
+    }
+    headers = {
+        "Authorization": f"Bearer {s.resend_api_key.strip()}",
+        "Content-Type": "application/json",
+    }
+    try:
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            resp = await client.post(RESEND_API_URL, json=payload, headers=headers)
+    except Exception as exc:
+        logger.error("Resend HTTPS API request failed for %s: %s", to_email, exc)
+        raise EmailDeliveryError(f"Failed to send email via Resend API: {exc}") from exc
+
+    if not resp.is_success:
+        logger.error("Resend API rejected email to %s (%s): %s", to_email, resp.status_code, resp.text[:300])
+        detail = ""
+        try:
+            body = resp.json()
+            detail = str(body.get("message") or body.get("name") or "")
+        except Exception:
+            detail = resp.text[:200]
+        raise EmailDeliveryError(f"Resend email failed ({resp.status_code}): {detail or 'Check RESEND_API_KEY and verified sender.'}")
+
+
 def _send_smtp_sync(to_email: str, subject: str, plain_body: str, html_body: str) -> None:
     s = get_settings()
     if not is_smtp_configured():
         raise EmailConfigError(
-            "Email service is not configured. Please set SMTP_HOST, SMTP_PORT, SMTP_USERNAME, "
-            "SMTP_PASSWORD, and SMTP_FROM_EMAIL in your .env file."
+            "Email service is not configured. Set BREVO_API_KEY (recommended for Render Free) "
+            "or RESEND_API_KEY, or SMTP_HOST/PORT/USERNAME/PASSWORD/FROM_EMAIL."
         )
 
     msg = EmailMessage()
@@ -53,10 +145,14 @@ def _send_smtp_sync(to_email: str, subject: str, plain_body: str, html_body: str
     context = ssl.create_default_context()
     host = s.smtp_host.strip()
     port = int(s.smtp_port)
+    password = s.smtp_password.strip()
+    if "gmail" in host.lower():
+        password = password.replace(" ", "")
+
     try:
         if port == 465:
             with smtplib.SMTP_SSL(host, port, timeout=15, context=context) as server:
-                server.login(s.smtp_username.strip(), s.smtp_password)
+                server.login(s.smtp_username.strip(), password)
                 server.send_message(msg)
         else:
             with smtplib.SMTP(host, port, timeout=15) as server:
@@ -64,18 +160,38 @@ def _send_smtp_sync(to_email: str, subject: str, plain_body: str, html_body: str
                 if s.smtp_use_tls:
                     server.starttls(context=context)
                     server.ehlo()
-                server.login(s.smtp_username.strip(), s.smtp_password)
+                server.login(s.smtp_username.strip(), password)
                 server.send_message(msg)
     except EmailConfigError:
         raise
+    except OSError as exc:
+        logger.error("SMTP delivery failed to %s: %s", to_email, exc)
+        if getattr(exc, "errno", None) == 101 or "network is unreachable" in str(exc).lower():
+            raise EmailDeliveryError(
+                "Outbound SMTP is blocked on this host ([Errno 101] Network is unreachable). "
+                "Set BREVO_API_KEY (or RESEND_API_KEY) in your server environment to send emails over HTTPS."
+            ) from exc
+        raise EmailDeliveryError(f"Failed to send email: {exc}") from exc
     except Exception as exc:
         logger.error("SMTP delivery failed to %s: %s", to_email, exc)
         raise EmailDeliveryError(f"Failed to send email: {exc}") from exc
 
 
 async def send_email(to_email: str, subject: str, plain_body: str, html_body: str) -> None:
-    """Send an email asynchronously without blocking the FastAPI event loop."""
-    await asyncio.to_thread(_send_smtp_sync, to_email, subject, plain_body, html_body)
+    """Send an email via Brevo HTTPS API, Resend HTTPS API, or SMTP fallback."""
+    if is_brevo_configured():
+        await _send_via_brevo(to_email, subject, plain_body, html_body)
+        return
+    if is_resend_configured():
+        await _send_via_resend(to_email, subject, plain_body, html_body)
+        return
+    if is_smtp_configured():
+        await asyncio.to_thread(_send_smtp_sync, to_email, subject, plain_body, html_body)
+        return
+    raise EmailConfigError(
+        "Email service is not configured. Set BREVO_API_KEY (recommended for Render Free) "
+        "or RESEND_API_KEY, or SMTP_HOST/PORT/USERNAME/PASSWORD/FROM_EMAIL."
+    )
 
 
 async def send_otp_email(to_email: str, user_name: str, otp_code: str) -> None:

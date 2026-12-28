@@ -42,6 +42,11 @@ class Settings(BaseSettings):
     smtp_from_email: str = ""
     smtp_use_tls: bool = True
 
+    # HTTPS Email API Providers (recommended on Render Free where outbound SMTP ports 25/465/587 are blocked)
+    brevo_api_key: str = ""
+    resend_api_key: str = ""
+    email_from: str = ""
+
     @property
     def cors_origin_list(self) -> list[str]:
         """Parse comma-separated CORS origins cleanly."""

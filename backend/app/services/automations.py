@@ -15,7 +15,7 @@ from app.routing.models import PlannerPreferences
 from app.services.email_service import (
     EmailConfigError,
     EmailDeliveryError,
-    is_smtp_configured,
+    is_email_configured,
     send_disruption_alert_email,
     send_journey_reminder_email,
 )
@@ -223,7 +223,7 @@ async def process_due_reminders(db) -> dict[str, int]:
             user_doc
             and user_doc.get("email_verified", True)
             and user_doc.get("email_notifications_enabled", True)
-            and is_smtp_configured()
+            and is_email_configured()
         ):
             try:
                 await send_journey_reminder_email(
@@ -377,7 +377,7 @@ async def process_disruption_alerts(db, *, disruption_id: str | None = None) -> 
                 user_doc
                 and user_doc.get("email_verified", True)
                 and user_doc.get("email_notifications_enabled", True)
-                and is_smtp_configured()
+                and is_email_configured()
             ):
                 try:
                     await send_disruption_alert_email(

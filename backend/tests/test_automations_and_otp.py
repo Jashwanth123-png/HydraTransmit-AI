@@ -66,6 +66,8 @@ async def test_otp_missing_smtp_returns_503_and_cleans_up(monkeypatch: pytest.Mo
     monkeypatch.setenv("SMTP_USERNAME", "")
     monkeypatch.setenv("SMTP_PASSWORD", "")
     monkeypatch.setenv("SMTP_FROM_EMAIL", "")
+    monkeypatch.setenv("BREVO_API_KEY", "")
+    monkeypatch.setenv("RESEND_API_KEY", "")
     monkeypatch.setenv("AUTH_SECRET", "test-no-smtp-secret")
     get_settings.cache_clear()
     rate_limiter.reset()
@@ -275,3 +277,91 @@ async def test_automation_one_reminders_and_two_disruptions(full_client) -> None
     upd = await client.put("/api/auth/me", headers=user_headers, json={"email_notifications_enabled": False})
     assert upd.status_code == 200
     assert upd.json()["user"]["email_notifications_enabled"] is False
+
+
+@pytest.mark.asyncio
+async def test_brevo_and_resend_https_email_providers(monkeypatch: pytest.MonkeyPatch) -> None:
+    import httpx
+    from app.services import email_service
+
+    captured_requests: list[dict] = []
+
+    class FakeResponse:
+        def __init__(self, status_code: int = 201, text: str = '{"messageId":"abc"}') -> None:
+            self.status_code = status_code
+            self.text = text
+
+        @property
+        def is_success(self) -> bool:
+            return 200 <= self.status_code < 300
+
+        def json(self) -> dict:
+            return {"messageId": "abc"}
+
+    class FakeAsyncClient:
+        def __init__(self, timeout: float = 15.0) -> None:
+            self.timeout = timeout
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            return None
+
+        async def post(self, url: str, json: dict, headers: dict):
+            captured_requests.append({"url": url, "json": json, "headers": headers})
+            return FakeResponse(201)
+
+    monkeypatch.setattr(httpx, "AsyncClient", FakeAsyncClient)
+
+    # Brevo takes priority over SMTP when configured
+    monkeypatch.setenv("BREVO_API_KEY", "xkeysib-test-key")
+    monkeypatch.setenv("RESEND_API_KEY", "")
+    monkeypatch.setenv("EMAIL_FROM", "sender@example.com")
+    get_settings.cache_clear()
+
+    assert email_service.is_email_configured() is True
+    await email_service.send_otp_email("user@example.com", "Abhi", "123456")
+    assert captured_requests[-1]["url"] == email_service.BREVO_API_URL
+    assert captured_requests[-1]["headers"]["api-key"] == "xkeysib-test-key"
+    assert captured_requests[-1]["json"]["sender"]["email"] == "sender@example.com"
+    assert captured_requests[-1]["json"]["to"] == [{"email": "user@example.com"}]
+    assert "123456" in captured_requests[-1]["json"]["htmlContent"]
+
+    # Resend works when Brevo is unset
+    monkeypatch.setenv("BREVO_API_KEY", "")
+    monkeypatch.setenv("RESEND_API_KEY", "re_test_key")
+    get_settings.cache_clear()
+
+    await email_service.send_otp_email("user2@example.com", "Abhi", "654321")
+    assert captured_requests[-1]["url"] == email_service.RESEND_API_URL
+    assert captured_requests[-1]["headers"]["Authorization"] == "Bearer re_test_key"
+    assert captured_requests[-1]["json"]["to"] == ["user2@example.com"]
+    assert "654321" in captured_requests[-1]["json"]["html"]
+
+    get_settings.cache_clear()
+
+
+@pytest.mark.asyncio
+async def test_smtp_errno_101_gives_helpful_hint(monkeypatch: pytest.MonkeyPatch) -> None:
+    import smtplib
+    from app.services import email_service
+
+    monkeypatch.setenv("BREVO_API_KEY", "")
+    monkeypatch.setenv("RESEND_API_KEY", "")
+    monkeypatch.setenv("SMTP_HOST", "smtp.gmail.com")
+    monkeypatch.setenv("SMTP_PORT", "587")
+    monkeypatch.setenv("SMTP_USERNAME", "sender@gmail.com")
+    monkeypatch.setenv("SMTP_PASSWORD", "abcd efgh ijkl mnop")
+    monkeypatch.setenv("SMTP_FROM_EMAIL", "sender@gmail.com")
+    get_settings.cache_clear()
+
+    def raise_unreachable(*args, **kwargs):
+        raise OSError(101, "Network is unreachable")
+
+    monkeypatch.setattr(smtplib, "SMTP", raise_unreachable)
+    with pytest.raises(email_service.EmailDeliveryError) as exc_info:
+        await email_service.send_otp_email("user@example.com", "Abhi", "123456")
+    assert "BREVO_API_KEY" in str(exc_info.value)
+
+    get_settings.cache_clear()

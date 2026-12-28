@@ -29,7 +29,7 @@ from app.security.validators import validate_anon_uuid
 from app.services.email_service import (
     EmailConfigError,
     EmailDeliveryError,
-    is_smtp_configured,
+    is_email_configured,
     send_otp_email,
 )
 
@@ -224,10 +224,10 @@ async def _issue_and_send_otp(email_raw: str, request: Request, db) -> dict:
         window_seconds=60,
     )
 
-    if not is_smtp_configured():
+    if not is_email_configured():
         raise HTTPException(
             status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
-            detail="Email service is not configured. Please set SMTP_HOST, SMTP_PORT, SMTP_USERNAME, SMTP_PASSWORD, and SMTP_FROM_EMAIL in .env.",
+            detail="Email service is not configured. Set BREVO_API_KEY (recommended on Render Free), RESEND_API_KEY, or SMTP_* settings.",
         )
 
     email = _normalize_email(email_raw)
